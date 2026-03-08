@@ -66,9 +66,14 @@ WSGI_APPLICATION = 'expense_project.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'expense_tracker_db',      # your DB name
+        'USER': 'your_db_user',            # your PostgreSQL username
+        'PASSWORD': 'sie1999+++',    # your PostgreSQL password
+        'HOST': 'localhost',               # or your DB host
+        'PORT': '5432',                    # default PostgreSQL port
     }
+    
 }
 
 
